@@ -105,7 +105,9 @@ function App() {
               </>
             )}
           </h1>
-          <p>Your personalized message goes here 💗</p>
+          <p>সেদিন হায়! দেখেছি তোমায়, সেই ক্ষীণক্ষণ। 
+            💗<br />
+            আজো হায়, দেখি তোমায় <br /> মনে জাগে শিহরণ 💗</p>
         </section>
 
         <Countdown

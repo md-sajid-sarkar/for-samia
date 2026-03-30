@@ -13,7 +13,7 @@ function MessageCard({ isActive }) {
   const curtainHintRef = useRef(null);
   const messageContentRef = useRef(null);
 
-  const message = `[Recipient Name],
+  const message = `[Future Wife],
 
 তুমছে ইশক হো গেয়া হেহেহে😓😩🥲। হামেশা সাথ রেহনা🤌🤌। হাম হামেশা একসাথ রাহুংগা😖।মে তুমকো মেরা দুনিয়া বানাকে রাখুংগা🫠। তুম বাছ মুজকো তুমহারা বানাকে রাখনা🥺।। মেরি নদী হো তুম, তুম বাছ মুজকো তুমহারা বানাকে রাখনা🙏🙏। হাম হামেশা সাব কুছ হামকে লিয়ে মানাকে নেংগে😭😭🥹। মে ছেরফ তুমহারা হুহু, ছেরফ তুমহারা☺️☺️☺️।তুম  চিন্তা মাত কারো।।।।।। 🎉
 
